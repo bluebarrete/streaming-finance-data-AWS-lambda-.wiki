@@ -18,6 +18,11 @@ KINESIS DATA FIREHOSE STREAM MONITORING:
 
 <img width="369" alt="image" src="https://user-images.githubusercontent.com/42550664/201448151-47c56116-ed41-48b5-8343-43be046a9b8f.png">
 
+
+
+
+
+
 <img width="417" alt="image" src="https://user-images.githubusercontent.com/42550664/201448158-ff2cf135-53c4-430b-9b16-ebb306edfd17.png">
 
 
